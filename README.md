@@ -67,3 +67,4 @@ In the Vercel project → **Settings** → **Domains**, add your domain and foll
 
 - GTO frequencies are educational approximations, not solver-exact ranges.
 - Requires a modern browser with ES module support.
+# gto-trainer
